@@ -16,12 +16,18 @@
 | Page Title | 3.21rem |
 | Heading | 2.42rem |
 | Sub-Heading | 1.42rem |
-| Sub-Heaading 2 | 
 * ### Capitalize font on buttons.
-* 
+* Text Color
 | Element | Specs |
 | --------|--------- |
 | Normal Text | #000000 (black) |
 | Button Text | #FFFFFF (white) |
 | Link Text (active) | #5e72e4(Blue) |
 | Link Text (visited) | No change |
+* Line height:
+| Element | Specs |
+| ------- | ----- |
+| Normal | 1.72rm |
+| Page Title | 3.21rem |
+| Heading | 2.86rem |
+| Sub-Heading | 2.14rem |
