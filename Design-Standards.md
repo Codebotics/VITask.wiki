@@ -1,6 +1,25 @@
 # Design Standards for Web Application
+***
+
 * Use a 4 color palette. It consists of white, red, purple and black.
 * Try to follow material design. (https://material.io/design/)
 * Use fontawesome or our own icons for iconography.
 * Use jQuery for animation.
 * Stick to our template and use the components provided in them (widgets, cards, forms etc.) instead of creating new ones.
+
+## FONT
+* ### Font Family: [Roboto](https://fonts.google.com/specimen/Roboto)
+* ### Font Size:
+| Element | Specs |
+| ------- | ----- |
+| Normal | 1rem |
+| Heading | 2.42rem |
+| Sub-Heading | 1.42rem |
+* ### Capitalize font on buttons.
+* 
+| Element | Specs |
+| --------|--------- |
+| Normal Text | #000000 (black) |
+| Button Text | #FFFFFF (white) |
+| Link Text (active) | #5e72e4(Blue) |
+| Link Text (visited) | No change |
