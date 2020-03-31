@@ -33,3 +33,8 @@
 | Page Title | 3.21rem |
 | Heading | 2.86rem |
 | Sub-Heading | 2.14rem |
+
+## Others
+* Buttons should have a width to height ration of 144:40 (preferable 144px width by 40 px height).
+* Small icons like checkboxes should be 28px.
+* Minimum spacing between any two elements including space between an element and screen border itself should be not less than 19px.
