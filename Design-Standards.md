@@ -13,8 +13,10 @@
 | Element | Specs |
 | ------- | ----- |
 | Normal | 1rem |
+| Page Title | 3.21rem |
 | Heading | 2.42rem |
 | Sub-Heading | 1.42rem |
+| Sub-Heaading 2 | 
 * ### Capitalize font on buttons.
 * 
 | Element | Specs |
