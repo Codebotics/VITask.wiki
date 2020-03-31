@@ -17,14 +17,16 @@
 | Heading | 2.42rem |
 | Sub-Heading | 1.42rem |
 * ### Capitalize font on buttons.
-* Text Color
+* ### Text Color:
+
 | Element | Specs |
-| --------|--------- |
-| Normal Text | #000000 (black) |
-| Button Text | #FFFFFF (white) |
-| Link Text (active) | #5e72e4(Blue) |
-| Link Text (visited) | No change |
-* Line height:
+| --------|------ |
+| Normal Text | #000000(black) |
+| Button Text | #FFFFFF(white) |
+| Link Text(active) | #5e72e4(Blue) |
+| Link Text(visited) | No change |
+* ### Line height:
+
 | Element | Specs |
 | ------- | ----- |
 | Normal | 1.72rm |
