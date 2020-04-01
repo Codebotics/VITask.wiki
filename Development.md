@@ -1,4 +1,4 @@
-# DEVOLOPMENT
+# DEVELOPMENT
 ## Filesystem Hierarchy
 ```
 VITask/
