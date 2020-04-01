@@ -8,7 +8,7 @@ The VITask API server extracts data from the official VIT University website for
 
 Wanna join in for the development?
 
-* Refer to the development for the project and file structures.
+* Refer to the [devolopment](https://github.com/Codebotics/VITask/wiki/Devolopment) for the project and file structures.
 * Refer to the coding standards we follow.
 * Refer to our [design standards](https://github.com/Codebotics/VITask/wiki/Design-Standards).
 * Look at how we handle data with our data models.
