@@ -105,6 +105,6 @@ Sending status with HTTP requests is necessary.
 	
 	`<!-- This is a long comment example.`<br>` This is a long comment example.`<br> `This is a long comment example.`<br>` This is a long comment example. ` <br>`->`
 
-- For uniformity save all the files with a &quot;.ejs&quot; extension and not &quot;.html&quot;.
+
 - Encapsulate the entire HTML body in the container class.
 - Use forms wherever possible and refrain from using the onclick function on each button and making AJAX requests.
